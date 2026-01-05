@@ -1,0 +1,7 @@
+{
+  "name": "Siloé en Málaga - Teresa's Birthday",
+  "description": "Una experiencia inmersiva para el regalo de cumpleaños de Teresa: Concierto de Siloé en Málaga 2026.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
